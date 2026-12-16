@@ -1,0 +1,30 @@
+:root{--bg:#fbf8f3;--card:#fff;--ink:#1f2328;--muted:#5b636b;--line:#e6e0d6;--accent:#6b4fd8;--accent-ink:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#16171a;--card:#1f2125;--ink:#ecedef;--muted:#a3a8b0;--line:#33363c;--accent:#a58bff;--accent-ink:#16171a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+header.app{display:flex;gap:16px;align-items:center;margin-bottom:8px}
+header.app .icon{width:64px;height:64px;border-radius:15px;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-size:34px;flex:none}
+h1{font-size:30px;line-height:1.2;margin:0}
+.tagline{margin:2px 0 0;color:var(--muted)}
+nav.tabs{position:sticky;top:0;z-index:1;background:var(--bg);display:flex;gap:8px;flex-wrap:wrap;padding:14px 0;margin-bottom:8px;border-bottom:1px solid var(--line)}
+nav.tabs a{padding:6px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:15px;font-weight:600}
+nav.tabs a:hover{border-color:var(--accent);color:var(--accent)}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 24px 20px;margin:24px 0;scroll-margin-top:72px}
+h2{font-size:24px;margin:20px 0 8px}
+h3{font-size:18px;margin:22px 0 4px}
+p,li{color:var(--ink)}
+ul{padding-left:22px}
+a{color:var(--accent)}
+.contact{display:inline-block;margin:6px 0 4px;padding:10px 18px;border-radius:10px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:700}
+.meta{color:var(--muted);font-size:14px}
+.summary{border-left:4px solid var(--accent);padding:4px 0 4px 14px;margin:14px 0}
+footer{color:var(--muted);font-size:14px;text-align:center;margin-top:40px}
+footer a{color:var(--muted)}
+.apps{list-style:none;padding:0;display:grid;gap:14px}
+.apps a{display:flex;gap:14px;align-items:center;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none}
+.apps a:hover{border-color:var(--accent)}
+.apps .icon{width:52px;height:52px;border-radius:12px;background:var(--accent);display:grid;place-items:center;font-size:28px;flex:none}
+.apps strong{display:block;font-size:19px}
+.apps span{color:var(--muted);font-size:15px}
